@@ -17,5 +17,5 @@ Le colloque "Questions de Pédagogies dans l'Enseignement Supérieur" a pour voc
  * Depuis 2017, les meilleures contributions se voient proposées d'être éditées sous forme étendue dans [les annales de QPES](https://ojs.uclouvain.be/index.php/Annales_QPES/index). 
  * Depuis 2026, QPES s'oganise sous forme d'une association dite 1901 (droit français). Le comité d'orientation actuel constitue les membres fondateurs. Les premières adhésions et élections se feront à l'occasion du colloque de 2027.
 
-L'associaiton QPES est une organisation indépendante et est piloté par un [comité d'orientation](/comite-orientation). 
+L'association QPES est une organisation indépendante et est piloté par un [comité d'orientation](/comite-orientation). 
 
