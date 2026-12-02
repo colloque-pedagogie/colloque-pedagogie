@@ -23,7 +23,7 @@ name                     : "Colloque QPES Questions de Pédagogie dans l'Enseign
 description              : "Site d'accueil du colloque Questions de Pédagogie dans l'Enseignement Supérieur - archives et actes"
 url                      : https://www.colloque-pedagogie.org/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : / # the subpath of your site, e.g. "/blog"
-repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+repository               : colloque-pedagogie/colloque-pedagogie
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
@@ -131,15 +131,15 @@ author:
 footer:
   links:
       # url:
+    - label: "Linkedin"
+      icon: "fab fa-fw fa-linkedin-square"
+      url: https://www.linkedin.com/groups/13192174/
     - label: "Facebook"
       icon: "fab fa-fw fa-facebook-square"
       url: https://www.facebook.com/colloqueqpes
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url:
-    - label: "GitLab"
-      icon: "fab fa-fw fa-gitlab"
-      url: https://gitlab.imt-atlantique.fr/jgilliot/colloque-pedagogie
+      url: https://github.com/colloque-pedagogie
     - label: "Bitbucket"
       icon: "fab fa-fw fa-bitbucket"
       # url:
