@@ -132,7 +132,7 @@ footer:
   links:
       # url:
     - label: "Linkedin"
-      icon: "fab fa-fw fa-linkedin-square"
+      icon: "fab fa-fw fa-linkedin"
       url: https://www.linkedin.com/groups/13192174/
     - label: "Facebook"
       icon: "fab fa-fw fa-facebook-square"
@@ -285,5 +285,5 @@ defaults:
       author_profile: false
       read_time: false
       comments: # true
-      share: true
+      # share: true
       related: true
